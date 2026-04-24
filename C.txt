@@ -1,0 +1,10 @@
+PS C:\Users\하윤\OneDrive\바탕 화면\2회차 과제> aws s3 ls s3://metacode-data-test/warehouse/adlakehouse/events/ --recursive --human-readable
+2026-04-22 14:50:06  696 Bytes warehouse/adlakehouse/events/data/HeqRIw/eventtime_day=2026-04-10/20260422_055004_00025_85d35-83a022d5-ea82-44c3-9eca-b13c9d29108b.parquet
+2026-04-22 14:50:14  674 Bytes warehouse/adlakehouse/events/data/ugXmRQ/eventtime_day=2026-04-11/20260422_055012_00034_rbzni-3c33cc01-e96b-4ac2-84fe-c8d0d952d409.parquet
+2026-04-22 14:49:52    1.5 KiB warehouse/adlakehouse/events/metadata/00000-bbfb2461-a9cc-4044-890d-7c34ab2d948b.metadata.json
+2026-04-22 14:50:06    2.5 KiB warehouse/adlakehouse/events/metadata/00001-3e5e6a12-7757-4e3c-bc19-15411bee8216.metadata.json
+2026-04-22 14:50:14    3.6 KiB warehouse/adlakehouse/events/metadata/00002-1addeb2e-bc9d-4598-8708-bfccb73f25ec.metadata.json
+2026-04-22 14:50:06    7.0 KiB warehouse/adlakehouse/events/metadata/152912d0-7ed5-453d-a32f-990466574770-m0.avro
+2026-04-22 14:50:14    7.0 KiB warehouse/adlakehouse/events/metadata/84998313-84a5-4bdf-b4af-1d966d56f091-m0.avro
+2026-04-22 14:50:14    4.3 KiB warehouse/adlakehouse/events/metadata/snap-2895329745429863562-1-84998313-84a5-4bdf-b4af-1d966d56f091.avro
+2026-04-22 14:50:06    4.2 KiB warehouse/adlakehouse/events/metadata/snap-3674806546358204826-1-152912d0-7ed5-453d-a32f-990466574770.avro

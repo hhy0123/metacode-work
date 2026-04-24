@@ -1,0 +1,4 @@
+PS C:\Users\하윤\OneDrive\바탕 화면\2회차 과제> aws s3 cp s3://metacode-data-test/warehouse/adlakehouse/events/metadata/00002-1addeb2e-bc9d-4598-8708-bfccb73f25ec.metadata.json - | python -c "import sys,json; m=json.load(sys.stdin); print('current-snapshot-id:', m['current-snapshot-id']); [print('  snapshot-id:', s['snapshot-id']) for s in m['snapshots']]"
+current-snapshot-id: 2895329745429863562
+  snapshot-id: 3674806546358204826
+  snapshot-id: 2895329745429863562
